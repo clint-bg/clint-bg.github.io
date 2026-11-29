@@ -2,16 +2,16 @@
 
 ## Book
 
-```{image} activities/support/bookimage.png
+```{image} activities/support/ebookimage.png
 :alt: "Front cover of book"
 :width: 200px
 :align: "left"
-target: "https://a.co/d/ffq0sum"
+target: "https://safetybook.numericsllc.com"
 ```
 
-Spiritual and physical safety is critical to navigate life at home and at work. This text includes navigation tools to help you and others stay spiritually and physically safe from the perspective of a Christian with experience as a chemical engineer in explosives safety for 15 years. Topics include spiritual safety and ethics, physical safety with process safety information and hazards analysis, and stewardship of our planet. The text is a foundation for a safety, health, and environment course in chemical engineering.
+Spiritual and physical safety is critical to navigate life at home and at work. This interactive textbook includes navigation tools to help you and others stay spiritually and physically safe from the perspective of a Christian with experience as a chemical engineer in explosives safety for 15 years. Topics include spiritual safety and ethics, physical safety with process safety information and hazards analysis, and stewardship of our planet. The text is a foundation for a safety, health, and environment course in chemical engineering.The eBook is available at [Web Link](https://safetybook.numericsllc.com). A paperback version is available on amazon at [Web Link](https://a.co/d/01Ds8ECh)
 
-Guymon, C. Foundations of Spiritual and Physical Safety: with Chemical Processes, Self Published, 2025. [Web Link](https://a.co/d/ffq0sum)
+Guymon, C. Foundations of Spiritual and Physical Safety: with Chemical Processes, Self Published, 2nd Edition, 2026. [Web Link](https://a.co/d/01Ds8ECh)
 
 ## Peer-Reviewed Articles
 
