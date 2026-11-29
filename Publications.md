@@ -4,7 +4,7 @@
 
 ```{image} activities/support/ebookimage.png
 :alt: "Front cover of book"
-:width: 200px
+:height: 350px
 :align: "left"
 target: "https://safetybook.numericsllc.com"
 ```
